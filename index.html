@@ -457,7 +457,17 @@ body { color: #f2f7f9; }
   backdrop-filter: blur(3px);
   box-shadow: 0 14px 44px rgba(0, 0, 0, .16);
 }
-</style>
+
+/* Full viewport hero and full width visual sections */
+.shell{width:100%;max-width:none}
+.nav{position:absolute;top:0;left:0;right:0;background:rgba(9,13,17,.62)}
+.hero{width:100%;height:100vh;height:100svh;min-height:0;max-height:none}
+.story-image{background-size:cover;background-position:center}
+.launch-stage{width:100%}
+/* Keep photography visible beneath interface overlays */
+.nav{background:rgba(9,13,17,.28)}
+.hero:before{background:linear-gradient(90deg,rgba(5,9,13,.58) 0%,rgba(5,9,13,.34) 35%,rgba(5,9,13,0) 78%),linear-gradient(0deg,rgba(9,13,17,.32) 0%,transparent 42%)}
+.story-image:after{background:linear-gradient(0deg,rgba(5,10,14,.55),transparent 45%)}</style>
 </head>
 <body><div class="scroll-progress" aria-hidden="true"></div><div class="shell">
 <header class="nav"><a href="#top" class="brand" aria-label="Гагарин — на главную"><span class="brand-mark"></span> GAGARIN / 1961</a><nav class="nav-links" id="nav"><a href="#story">История</a><a href="#mission">Миссия</a><a href="#launch">Старт</a><a href="#chronicle">Хроника</a><a href="#facts">Факты</a><a href="#legacy">Наследие</a></nav><div class="nav-index">12.04.1961 &nbsp; / &nbsp; ЗЕМЛЯ</div><button class="menu" aria-label="Открыть меню" aria-expanded="false">☰</button></header>
